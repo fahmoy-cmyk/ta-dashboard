@@ -16,13 +16,12 @@ import pickle, os, warnings
 warnings.filterwarnings('ignore')
 
 # ─────────────────────────────────────────
-# KONFIGURASI PATH
+# KONFIGURASI PATH (Sesuai struktur folder di GitHub)
 # ─────────────────────────────────────────
-PATH_DENGAN   = r"D:\TUGAS AKHIR\PENGAMBILAN DATA\dataset_dengan_getaran.csv"
-PATH_TANPA    = r"D:\TUGAS AKHIR\PENGAMBILAN DATA\dataset_tanpa_getaran.csv"
-PKL_REDAMAN   = r"D:\TUGAS AKHIR\PENGAMBILAN DATA\output_ann\1_hasil_ann\model_ann_redaman.pkl"
-PKL_BER       = r"D:\TUGAS AKHIR\PENGAMBILAN DATA\output_ann\1_hasil_ann\model_ann_ber.pkl"
-
+PATH_DENGAN   = "dataset_dengan_getaran.csv"
+PATH_TANPA    = "dataset_tanpa_getaran.csv"
+PKL_REDAMAN   = "output_ann/1_hasil_ann/model_ann_redaman.pkl"
+PKL_BER       = "output_ann/1_hasil_ann/model_ann_ber.pkl"
 # Parameter sistem
 AF, AS, AK, A_SPLITTER = 0.20, 0.10, 0.25, 14.16
 PTX = 4.0
